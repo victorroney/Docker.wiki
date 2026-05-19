@@ -1,16 +1,8 @@
 
-`FROM golang AS buildando
+# Lembrar de escrever algo aqui
 
-ADD . /src
+## digitar alguma coisa algum ensinamento
 
-WORKDIR /src
+### vai dar certo você só precisa começar
 
-RUN go mod init goapp && go build -o goapp
-
-FROM alpine:3.1
-
-WORKDIR /app
-
-COPY --from=buildando /src/goapp /app
-
-ENTRYPOINT ./goapp`
+`é mais facíl do que você pensa`
